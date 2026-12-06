@@ -1,0 +1,2 @@
+# awakeningapp.github.io-
+Funciones 
